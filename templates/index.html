@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ClipGenius AI — Shorts Generator</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="shell">
+  <nav><div class="brand"><span class="logo">✂</span> ClipGenius <b>AI</b></div><span class="pill">LOCAL MVP</span></nav>
+  <main>
+    <section class="hero">
+      <div class="eyebrow">LONG VIDEO → SHORT-FORM CONTENT</div>
+      <h1>One video.<br><span>Many moments.</span></h1>
+      <p>Paste a YouTube link. AI finds promising moments, crops them vertically and adds subtitles.</p>
+    </section>
+    <section class="panel">
+      <form id="form">
+        <label for="url">YouTube video URL</label>
+        <div class="urlrow"><input id="url" name="url" type="url" placeholder="https://www.youtube.com/watch?v=..." required><button id="submit" type="submit">Generate clips <span>↗</span></button></div>
+        <div class="hint">Use videos you own or have permission to download and edit.</div>
+      </form>
+      <div id="status" class="status" hidden><div class="spinner"></div><div><b id="statusTitle">Working on your video…</b><p id="statusText">Downloading and preparing audio. This can take a while.</p></div></div>
+      <div id="error" class="error" hidden></div>
+    </section>
+    <section id="results" hidden><div class="resultshead"><div><div class="eyebrow">YOUR OUTPUT</div><h2 id="videoTitle">Generated clips</h2></div><span class="pill green" id="clipCount"></span></div><div id="clipGrid" class="grid"></div><p class="hint">Tip: watch each clip and check the framing/captions before posting.</p></section>
+    <section class="steps"><div><span>01</span><b>Paste a link</b><p>Start with a YouTube video you can use.</p></div><div><span>02</span><b>AI finds moments</b><p>Speech-to-text and a simple highlight scorer rank segments.</p></div><div><span>03</span><b>Download Shorts</b><p>Get vertical MP4 clips with subtitles.</p></div></section>
+  </main>
+  <footer>ClipGenius AI · Prototype runs on your computer · Your files stay local</footer>
+</div>
+<script src="/static/app.js"></script>
+</body></html>
